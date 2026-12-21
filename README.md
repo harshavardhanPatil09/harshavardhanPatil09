@@ -86,12 +86,10 @@ Machine Learning · Deep Learning · PyTorch Geometric · Computer Vision · NLP
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshavardhanPatil09&bg_color=0D1117&color=38BDF8&line=0066FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
-<!-- Optional contribution snake: enable the workflow in the accompanying setup instructions before uncommenting.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshavardhanPatil09/harshavardhanPatil09/output/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/harshavardhanPatil09/harshavardhanPatil09/output/github-contribution-grid-snake.svg" />
 </picture>
--->
 
 ## Let's Connect
 
