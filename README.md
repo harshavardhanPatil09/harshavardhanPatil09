@@ -50,16 +50,6 @@ Machine Learning · Deep Learning · PyTorch Geometric · Computer Vision · NLP
 ![Render](https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626)
 
-## Featured Projects
-
-| Project | What it does | Technology |
-| :--- | :--- | :--- |
-| [**BioPhyto**](https://github.com/harshavardhanPatil09/Biopytho) | Phytotoxicity analytics and bioassay management with secure APIs, bulk Excel ingestion, forecasting and PDF reporting. | React, FastAPI, PostgreSQL, SQLAlchemy |
-| [**Antigravity Voice**](https://github.com/harshavardhanPatil09/End-to-End-voice-for-INDIA) | Local-first conversational AI for Hindi and Hinglish, integrating speech recognition, LLM inference and streaming speech synthesis. | Python, Pipecat, Ollama, Faster-Whisper, Kokoro |
-| [**AeroPredict AI**](https://github.com/harshavardhanPatil09/AeroPredict) | Predictive maintenance platform estimating jet engine remaining useful life using NASA C-MAPSS sensor data. | Python, Hybrid Deep Learning |
-| [**PowerPilot**](https://github.com/harshavardhanPatil09/PowerPilot) | Intelligent load balancing agent for smart buildings. | Smart Energy Management |
-| **FinFlow** | Cross-platform personal finance app with an LLM-powered assistant, budgeting, savings goals and offline-first transaction management. | Flutter, FastAPI, SQLite, LangChain, Groq |
-| [**Smart Inventory System**](https://github.com/harshavardhanPatil09/SmartInventroySystem) | Desktop inventory management, billing and sales analytics application. | Java Swing, MySQL |
 
 <div align="center">
   <a href="https://github.com/harshavardhanPatil09?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
@@ -71,14 +61,6 @@ Machine Learning · Deep Learning · PyTorch Geometric · Computer Vision · NLP
 - **AI/ML Virtual Internship:** Completed a 10-week internship through AICTE and EduSkills, supported by the India Edu Program and Google for Developers (2026).
 - **TechFieasta Finalist — 2024.**
 
-## GitHub Analytics
-
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=harshavardhanPatil09&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshavardhanPatil09&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
-  <br/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhanPatil09&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used repository languages" />
-</div>
 
 ## Contribution Activity
 
