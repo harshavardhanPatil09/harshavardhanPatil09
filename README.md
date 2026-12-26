@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm an **Applied AI Full-Stack Developer** pursuing a **B.Tech in Computer Science** at **AISSMS Institute of Information Technology, Pune (2024–2028)** *(CGPA: 7.6 up to 4th Sem)*.
+I'm an **Applied AI Full-Stack Developer** pursuing a **B.Tech in Computer Science** at **AISSMS Institute of Information Technology, Pune (2024–2028)** .
 
 I build intelligent applications that combine practical AI, reliable backend systems, and intuitive user experiences—spanning conversational voice AI, predictive ML platforms, real-time web architectures, and end-to-end product engineering.
 
